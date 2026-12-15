@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply antialiased;
+    }
+    
+    body {
+        @apply text-gray-900;
+    }
+}
+
+@layer components {
+    .input-field {
+        @apply w-full px-3 py-2 border border-gray-300 rounded-lg 
+               focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent
+               transition-colors duration-200;
+    }
+    
+    .input-field:invalid:not(:placeholder-shown) {
+        @apply border-red-500;
+    }
+    
+    .btn-primary {
+        @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-medium 
+               hover:bg-blue-700 transition-colors duration-200
+               focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+    }
+    
+    .btn-secondary {
+        @apply bg-gray-200 text-gray-800 px-6 py-3 rounded-lg font-medium 
+               hover:bg-gray-300 transition-colors duration-200
+               focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+    }
+    
+    .badge {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+    }
+    
+    .badge-success {
+        @apply bg-green-100 text-green-800;
+    }
+    
+    .badge-warning {
+        @apply bg-yellow-100 text-yellow-800;
+    }
+    
+    .badge-info {
+        @apply bg-blue-100 text-blue-800;
+    }
+    
+    .badge-danger {
+        @apply bg-red-100 text-red-800;
+    }
+    
+    .card {
+        @apply bg-white rounded-xl shadow-sm border border-gray-200 p-6;
+    }
+    
+    .table-container {
+        @apply overflow-x-auto;
+    }
+    
+    .table {
+        @apply w-full;
+    }
+    
+    .table th {
+        @apply px-4 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+    }
+    
+    .table td {
+        @apply px-4 py-3 text-sm;
+    }
+    
+    .table tbody tr {
+        @apply hover:bg-gray-50;
+    }
+    
+    .table tbody tr:not(:last-child) {
+        @apply border-b border-gray-200;
+    }
+}
+
+@layer utilities {
+    .scrollbar-thin {
+        scrollbar-width: thin;
+        scrollbar-color: #d1d5db transparent;
+    }
+    
+    .scrollbar-thin::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+    
+    .scrollbar-thin::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+        background-color: #d1d5db;
+        border-radius: 3px;
+    }
+}
